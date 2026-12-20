@@ -47,15 +47,17 @@ flutter test
 
 There are 52 tests in nine files. On the untouched starter, 31 pass and 21 fail. The 31 that pass check given code, the screens of weeks 3 and 4 among it. The failing tests are expected. GitHub Actions runs the same tests on every push, so it shows a red cross until you finish. When all seven TODOs are done, the last line says `All tests passed!`
 
-## My screenshot
+## My screenshots
 
-![The home screen with my entries on my phone](screenshot.png)
+### Mobile App (Home Screen with Entries)
+![The home screen with my entries on my phone](screenshot1.png)
 
-Replace this picture with your own. Add one entry of your own in the app, take a screenshot of the home screen with that entry at the top of the list on your phone, name it `screenshot.png`, and put it in the top folder of this repository, next to this README.
+### Flutter Test Results
+![All Flutter tests passing](screenshot.png)
 
-## AI log
+## AI note
 
-From this week, AI may write code with you (AI Level 2), and you keep a log of how you used it. The log is the file `AI_LOG.md`, next to this README. The handout says what goes in it.
+I used AI help only to understand and resolve errors that came up while running `flutter test` and to clarify the concepts.
 
 ## Next weeks
 
